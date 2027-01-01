@@ -1,0 +1,39 @@
+{
+  "name": "tech-level-mapper",
+  "version": "1.0.0",
+  "description": "Map tech engineering levels side-by-side (Google L5 vs Amazon L6 vs Meta E5 vs Microsoft 63 vs Flipkart SDE-3) \u2014 by ILoveResume",
+  "main": "index.js",
+  "bin": {
+    "tech-level-mapper": "bin/cli.js"
+  },
+  "files": [
+    "index.js",
+    "bin/cli.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node -e \"const { mapLevel } = require('./index'); if (mapLevel('SDE-3').matches[0].meta !== 'E5') process.exit(1); console.log('OK: SDE-3->E5');\""
+  },
+  "keywords": [
+    "tech-levels",
+    "salary-bands",
+    "google-l5",
+    "amazon-l6",
+    "levels-fyi-alternative",
+    "iloveresume"
+  ],
+  "author": "ILoveResume <support@iloveresume.tech> (https://iloveresume.tech)",
+  "license": "MIT",
+  "homepage": "https://iloveresume.tech/intel/levels",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CoderUday1/tech-company-360-salaries-intel.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CoderUday1/tech-company-360-salaries-intel/issues"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

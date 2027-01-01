@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tech-level-mapper"
+version = "1.0.0"
+description = "Map tech engineering levels side-by-side (Google L5 vs Amazon L6 vs Meta E5 vs Microsoft 63 vs Flipkart SDE-3) — by ILoveResume"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "ILoveResume", email = "support@iloveresume.tech"}]
+keywords = ["tech-levels", "salary-bands", "google-l5", "amazon-l6", "levels-fyi-alternative", "iloveresume"]
+
+[project.urls]
+Homepage = "https://iloveresume.tech/intel/levels"
+Repository = "https://github.com/CoderUday1/tech-company-360-salaries-intel"
+"Live Web Tool" = "https://iloveresume.tech/intel/levels"
+
+[project.scripts]
+tech-level-mapper = "tech_level_mapper:main"
+
+[tool.setuptools.packages.find]
+include = ["tech_level_mapper*"]
